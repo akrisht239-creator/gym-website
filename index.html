@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Karkhana Gym | Premium Fitness Studio in Durgakund, Varanasi</title>
+  <meta name="description" content="Fitness Karkhana Gym — Varanasi's premium strength & conditioning factory. Certified trainers, modern equipment, and results-driven programs at Kabir Nagar Road, Near JRS, Durgakund, Varanasi.">
+  <meta name="keywords" content="gym in Varanasi, Durgakund gym, Fitness Karkhana, personal training Varanasi, best gym Varanasi">
+  <meta name="author" content="Fitness Karkhana Gym">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fitness Karkhana Gym | Varanasi">
+  <meta property="og:description" content="Transform Your Body. Transform Your Life. Premium gym at Durgakund, Varanasi.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts: Oswald (industrial display) + Inter (clean body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <span class="loader__gear">⚙</span>
+      <span class="loader__text">FITNESS <em>KARKHANA</em></span>
+    </div>
+    <div class="loader__bar"><span class="loader__bar-fill"></span></div>
+  </div>
+
+  <!-- ===================== SKIP LINK (a11y) ===================== -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="#home" class="navbar__logo" aria-label="Fitness Karkhana Gym home">
+        <span class="navbar__logo-icon">⚙</span>
+        <span class="navbar__logo-text">FITNESS<br><em>KARKHANA</em></span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#trainers" class="nav-link">Trainers</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#membership" class="nav-link">Membership</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#membership" class="btn btn--primary btn--small">Join Now</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home">
+      <!-- Background video/image placeholder -->
+      <div class="hero__bg">
+        <div class="hero__bg-image" style="background-image:url('images/hero-bg.jpg');"></div>
+        <video class="hero__bg-video" autoplay muted loop playsinline poster="images/hero-bg.jpg">
+          <!-- Replace src below with real gym reel -->
+          <source src="assets/hero-video-placeholder.mp4" type="video/mp4">
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="hero__grid-lines" aria-hidden="true"></div>
+      </div>
+
+      <!-- Floating decorative elements -->
+      <div class="floating-el floating-el--1" aria-hidden="true">⚙</div>
+      <div class="floating-el floating-el--2" aria-hidden="true">⬢</div>
+      <div class="floating-el floating-el--3" aria-hidden="true">◆</div>
+
+      <div class="hero__content container">
+        <div class="hero__badge reveal-up">
+          <span class="hero__badge-dot"></span>
+          Durgakund, Varanasi's Strength Factory
+        </div>
+
+        <h1 class="hero__headline reveal-up">
+          Transform Your Body.<br>
+          <span class="text-gradient">Transform Your Life.</span>
+        </h1>
+
+        <p class="hero__subtext reveal-up">
+          Forged at Kabir Nagar Road, Near JRS — where discipline meets machinery.
+          Real trainers, real equipment, real results.
+        </p>
+
+        <div class="hero__cta reveal-up">
+          <a href="#membership" class="btn btn--primary btn--large">
+            <span>Join Now</span>
+          </a>
+          <a href="#contact" class="btn btn--outline btn--large">
+            <span>Free Trial</span>
+          </a>
+        </div>
+
+        <div class="hero__stats reveal-up">
+          <div class="stat">
+            <span class="stat__num" data-count="1200">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Members Trained</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="12">0</span>
+            <span class="stat__label">Expert Trainers</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="8">0</span>
+            <span class="stat__label">Years Running</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
+        <span class="hero__scroll-line"></span>
+        SCROLL
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal-left">
+          <div class="about__img-frame">
+            <img src="images/about-gym-floor.jpg" alt="Fitness Karkhana Gym training floor" loading="lazy">
+          </div>
+          <div class="about__plate">
+            <span class="about__plate-num">08</span>
+            <span class="about__plate-label">Years<br>of Forging<br>Strength</span>
+          </div>
+        </div>
+
+        <div class="about__copy reveal-right">
+          <span class="eyebrow">// About The Karkhana</span>
+          <h2 class="section-title">Where Ordinary Bodies Are <span class="text-gradient">Manufactured</span> Into Strong Ones</h2>
+          <p>
+            Fitness Karkhana Gym isn't just another gym in Varanasi — it's a workshop for
+            self-improvement. Tucked along Kabir Nagar Road near JRS in Durgakund, we built
+            this space on one belief: transformation is a process, not an accident, and every
+            process needs the right tools, the right guidance, and the right environment.
+          </p>
+          <p>
+            From free weights to functional training rigs, cardio bays to dedicated coaching
+            corners, every station here is calibrated for one outcome — your progress.
+            Whether you're walking in for your first rep or chasing a competition-ready
+            physique, our floor is built to meet you exactly where you are.
+          </p>
+
+          <ul class="about__points">
+            <li><span class="about__point-icon">✓</span> Clean, air-conditioned training floor</li>
+            <li><span class="about__point-icon">✓</span> Beginner to advanced programming</li>
+            <li><span class="about__point-icon">✓</span> Dedicated women's training hours</li>
+          </ul>
+
+          <a href="#services" class="link-arrow">Explore what we offer <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// Assembly Line of Results</span>
+          <h2 class="section-title">Why Train At The Karkhana</h2>
+          <p class="section-sub">Six stations. One machine. Built to manufacture strength, consistently.</p>
+        </div>
+
+        <div class="why__grid">
+          <!-- Card template repeated: edit icon/title/desc per card -->
+          <div class="why-card reveal-up" style="--d:0s">
+            <div class="why-card__icon">🏆</div>
+            <h3>Certified Trainers</h3>
+            <p>Every coach on our floor is certified and experienced in building real, sustainable results.</p>
+          </div>
+          <div class="why-card reveal-up" style="--d:0.1s">
+            <div class="why-card__icon">🏋️</div>
+            <h3>Latest Equipment</h3>
+            <p>Modern strength and cardio machines maintained to factory-fresh condition, always.</p>
+          </div>
+          <div class="why-card reveal-up" style="--d:0.2s">
+            <div class="why-card__icon">🔥</div>
+            <h3>Cardio Zone</h3>
+            <p>A dedicated cardio bay with treadmills, cycles, and rowers for every conditioning goal.</p>
+          </div>
+          <div class="why-card reveal-up" style="--d:0.3s">
+            <div class="why-card__icon">💪</div>
+            <h3>Strength Training</h3>
+            <p>Free weights, racks, and machines engineered for serious, progressive overload.</p>
+          </div>
+          <div class="why-card reveal-up" style="--d:0.4s">
+            <div class="why-card__icon">⚡</div>
+            <h3>Functional Training</h3>
+            <p>Battle ropes, kettlebells, and rigs that train your body to move better in real life.</p>
+          </div>
+          <div class="why-card reveal-up" style="--d:0.5s">
+            <div class="why-card__icon">🎯</div>
+            <h3>Personal Coaching</h3>
+            <p>One-on-one programming and form correction to fast-track your specific goals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// Production Lines</span>
+          <h2 class="section-title">Our Services</h2>
+          <p class="section-sub">Pick your program. We'll build the rest.</p>
+        </div>
+
+        <div class="services__grid">
+          <div class="service-card reveal-up">
+            <div class="service-card__icon">🏋️‍♂️</div>
+            <h3>Strength & Conditioning</h3>
+            <p>Progressive strength programs for muscle, power, and long-term joint health.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-card__icon">🔥</div>
+            <h3>Fat Loss Transformation</h3>
+            <p>Structured cardio + nutrition guided plans to help you shed fat sustainably.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-card__icon">🧘</div>
+            <h3>Mobility & Recovery</h3>
+            <p>Stretching, mobility drills, and recovery protocols to keep you training pain-free.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-card__icon">🥗</div>
+            <h3>Diet & Nutrition Guidance</h3>
+            <p>Simple, sustainable meal frameworks tailored to your training and lifestyle.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-card__icon">👥</div>
+            <h3>Group Classes</h3>
+            <p>High-energy group sessions that build community while you build muscle.</p>
+          </div>
+          <div class="service-card reveal-up">
+            <div class="service-card__icon">🥊</div>
+            <h3>MMA & Combat Fitness</h3>
+            <p>Functional combat conditioning for athletes and enthusiasts alike.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MEMBERSHIP PLANS ===================== -->
+    <section class="membership" id="membership">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// Choose Your Blueprint</span>
+          <h2 class="section-title">Membership Plans</h2>
+          <p class="section-sub">Transparent pricing. No hidden charges. Cancel-friendly.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <!-- BASIC -->
+          <div class="price-card reveal-up">
+            <h3 class="price-card__name">Basic</h3>
+            <p class="price-card__desc">For those getting started</p>
+            <div class="price-card__amount"><span>₹</span>999<span class="price-card__period">/mo</span></div>
+            <ul class="price-card__features">
+              <li>✓ Full gym floor access</li>
+              <li>✓ Locker facility</li>
+              <li>✓ Standard hours access</li>
+              <li class="muted">✗ Personal training</li>
+              <li class="muted">✗ Diet consultation</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Get Started</a>
+          </div>
+
+          <!-- STANDARD -->
+          <div class="price-card reveal-up" style="--d:0.1s">
+            <h3 class="price-card__name">Standard</h3>
+            <p class="price-card__desc">For consistent progress</p>
+            <div class="price-card__amount"><span>₹</span>1799<span class="price-card__period">/mo</span></div>
+            <ul class="price-card__features">
+              <li>✓ Full gym floor access</li>
+              <li>✓ Locker + shower facility</li>
+              <li>✓ Extended hours access</li>
+              <li>✓ Monthly diet consultation</li>
+              <li class="muted">✗ 1-on-1 personal training</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline btn--block">Get Started</a>
+          </div>
+
+          <!-- PREMIUM (highlighted) -->
+          <div class="price-card price-card--featured reveal-up" style="--d:0.2s">
+            <span class="price-card__tag">Most Popular</span>
+            <h3 class="price-card__name">Premium</h3>
+            <p class="price-card__desc">For serious transformation</p>
+            <div class="price-card__amount"><span>₹</span>2999<span class="price-card__period">/mo</span></div>
+            <ul class="price-card__features">
+              <li>✓ 24/7 full gym access</li>
+              <li>✓ Premium locker + shower</li>
+              <li>✓ Weekly 1-on-1 personal training</li>
+              <li>✓ Custom diet & nutrition plan</li>
+              <li>✓ Priority booking for classes</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary btn--block">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BMI CALCULATOR ===================== -->
+    <section class="bmi" id="bmi">
+      <div class="container bmi__grid">
+        <div class="bmi__copy reveal-left">
+          <span class="eyebrow">// Diagnostic Tool</span>
+          <h2 class="section-title">Check Your <span class="text-gradient">BMI</span></h2>
+          <p>Get an instant read on where you stand. This is a starting gauge, not a verdict —
+            our trainers will build your real plan on your first visit.</p>
+        </div>
+
+        <div class="bmi__card reveal-right">
+          <div class="bmi__inputs">
+            <label for="bmiHeight">Height (cm)</label>
+            <input type="number" id="bmiHeight" placeholder="e.g. 170" min="50" max="250">
+
+            <label for="bmiWeight">Weight (kg)</label>
+            <input type="number" id="bmiWeight" placeholder="e.g. 65" min="20" max="300">
+
+            <button class="btn btn--primary btn--block" id="bmiCalcBtn" type="button">Calculate BMI</button>
+          </div>
+
+          <div class="bmi__result" id="bmiResult" aria-live="polite">
+            <div class="bmi__gauge">
+              <div class="bmi__gauge-fill" id="bmiGaugeFill"></div>
+            </div>
+            <div class="bmi__value" id="bmiValue">--</div>
+            <div class="bmi__category" id="bmiCategory">Enter your details above</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRAINERS ===================== -->
+    <section class="trainers" id="trainers">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// Meet The Engineers</span>
+          <h2 class="section-title">Our Trainers</h2>
+          <p class="section-sub">The people who turn plans into progress.</p>
+        </div>
+
+        <div class="trainers__grid">
+          <div class="trainer-card reveal-up">
+            <div class="trainer-card__img">
+              <img src="images/trainer-1.jpg" alt="Head Trainer at Fitness Karkhana Gym" loading="lazy">
+            </div>
+            <h3>Rohit Verma</h3>
+            <span class="trainer-card__role">Head Strength Coach</span>
+            <p>8+ years building strength athletes. Specializes in powerlifting form and progressive overload.</p>
+            <div class="trainer-card__social">
+              <a href="#" aria-label="Rohit on Instagram">IG</a>
+              <a href="#" aria-label="Rohit on WhatsApp">WA</a>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up" style="--d:0.1s">
+            <div class="trainer-card__img">
+              <img src="images/trainer-2.jpg" alt="Fat loss trainer at Fitness Karkhana Gym" loading="lazy">
+            </div>
+            <h3>Anjali Singh</h3>
+            <span class="trainer-card__role">Fat Loss & Nutrition Coach</span>
+            <p>Certified nutrition coach helping members build sustainable fat-loss habits.</p>
+            <div class="trainer-card__social">
+              <a href="#" aria-label="Anjali on Instagram">IG</a>
+              <a href="#" aria-label="Anjali on WhatsApp">WA</a>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up" style="--d:0.2s">
+            <div class="trainer-card__img">
+              <img src="images/trainer-3.jpg" alt="Functional training coach at Fitness Karkhana Gym" loading="lazy">
+            </div>
+            <h3>Karan Yadav</h3>
+            <span class="trainer-card__role">Functional & Combat Coach</span>
+            <p>Former MMA competitor training members in functional strength and combat fitness.</p>
+            <div class="trainer-card__social">
+              <a href="#" aria-label="Karan on Instagram">IG</a>
+              <a href="#" aria-label="Karan on WhatsApp">WA</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SUCCESS STORIES / TESTIMONIALS ===================== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// Output Quality</span>
+          <h2 class="section-title">Success Stories</h2>
+        </div>
+
+        <div class="testi-slider reveal-up">
+          <div class="testi-slider__track" id="testiTrack">
+            <div class="testi-slide">
+              <p class="testi-slide__quote">"I lost 14 kgs in 6 months at Fitness Karkhana. The trainers actually track your progress — it never felt like just another gym."</p>
+              <div class="testi-slide__author">
+                <img src="images/testimonial-1.jpg" alt="Member Priya S." loading="lazy">
+                <div><strong>Priya S.</strong><span>Member since 2023</span></div>
+              </div>
+            </div>
+            <div class="testi-slide">
+              <p class="testi-slide__quote">"Best strength coaching in Durgakund, hands down. My squat doubled in a year under Rohit's programming."</p>
+              <div class="testi-slide__author">
+                <img src="images/testimonial-2.jpg" alt="Member Aman K." loading="lazy">
+                <div><strong>Aman K.</strong><span>Member since 2022</span></div>
+              </div>
+            </div>
+            <div class="testi-slide">
+              <p class="testi-slide__quote">"Clean equipment, real guidance, and a schedule that actually works around my job. Worth every rupee."</p>
+              <div class="testi-slide__author">
+                <img src="images/testimonial-3.jpg" alt="Member Sneha R." loading="lazy">
+                <div><strong>Sneha R.</strong><span>Member since 2024</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-slider__controls">
+            <button id="testiPrev" aria-label="Previous testimonial">←</button>
+            <div class="testi-slider__dots" id="testiDots"></div>
+            <button id="testiNext" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// The Floor</span>
+          <h2 class="section-title">Gallery</h2>
+        </div>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <button class="gallery__item reveal-up" data-full="images/gallery-1.jpg">
+            <img src="images/gallery-1.jpg" alt="Gym equipment floor" loading="lazy">
+          </button>
+          <button class="gallery__item reveal-up" data-full="images/gallery-2.jpg" style="--d:0.05s">
+            <img src="images/gallery-2.jpg" alt="Free weights section" loading="lazy">
+          </button>
+          <button class="gallery__item reveal-up" data-full="images/gallery-3.jpg" style="--d:0.1s">
+            <img src="images/gallery-3.jpg" alt="Cardio zone" loading="lazy">
+          </button>
+          <button class="gallery__item reveal-up" data-full="images/gallery-4.jpg" style="--d:0.15s">
+            <img src="images/gallery-4.jpg" alt="Personal training session" loading="lazy">
+          </button>
+          <button class="gallery__item reveal-up" data-full="images/gallery-5.jpg" style="--d:0.2s">
+            <img src="images/gallery-5.jpg" alt="Functional training rig" loading="lazy">
+          </button>
+          <button class="gallery__item reveal-up" data-full="images/gallery-6.jpg" style="--d:0.25s">
+            <img src="images/gallery-6.jpg" alt="Group class in session" loading="lazy">
+          </button>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox__close" id="lightboxClose" aria-label="Close gallery viewer">✕</button>
+        <img src="" alt="" id="lightboxImg">
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">// Visit The Karkhana</span>
+          <h2 class="section-title">Get In Touch</h2>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal-left">
+            <div class="contact__map">
+              <!-- Replace with real Google Maps embed src -->
+              <iframe
+                src="https://www.google.com/maps?q=Durgakund,Varanasi,Uttar+Pradesh&output=embed"
+                width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Fitness Karkhana Gym location on Google Maps">
+              </iframe>
+            </div>
+
+            <div class="contact__detail">
+              <span class="contact__detail-icon">📍</span>
+              <div>
+                <strong>Address</strong>
+                <p>Fitness Karkhana Gym, Kabir Nagar Road,<br>Near JRS, Durgakund, Varanasi, Uttar Pradesh</p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <p><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-icon">🕒</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: 6:00 AM – 12:00 PM</p>
+              </div>
+            </div>
+
+            <a href="https://wa.me/91XXXXXXXXXX" class="btn btn--whatsapp" target="_blank" rel="noopener">
+              <span>💬 Chat on WhatsApp</span>
+            </a>
+          </div>
+
+          <form class="contact__form reveal-right" id="contactForm">
+            <div class="form-row">
+              <label for="cfName">Full Name</label>
+              <input type="text" id="cfName" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-row">
+              <label for="cfPhone">Phone Number</label>
+              <input type="tel" id="cfPhone" name="phone" required placeholder="10-digit mobile number">
+            </div>
+            <div class="form-row">
+              <label for="cfEmail">Email</label>
+              <input type="email" id="cfEmail" name="email" placeholder="you@example.com">
+            </div>
+            <div class="form-row">
+              <label for="cfMessage">Message</label>
+              <textarea id="cfMessage" name="message" rows="4" placeholder="Tell us your fitness goal..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo">
+          <span class="navbar__logo-icon">⚙</span>
+          <span class="navbar__logo-text">FITNESS<br><em>KARKHANA</em></span>
+        </a>
+        <p>Forging strength on Kabir Nagar Road, Near JRS, Durgakund, Varanasi — one rep at a time.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="YouTube">yt</a>
+          <a href="#" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Opening Hours</h4>
+        <ul class="footer__hours">
+          <li><span>Mon – Sat</span><span>5:00 AM – 10:00 PM</span></li>
+          <li><span>Sunday</span><span>6:00 AM – 12:00 PM</span></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li>Kabir Nagar Road, Near JRS,<br>Durgakund, Varanasi, UP</li>
+          <li><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> Fitness Karkhana Gym. All rights reserved.</p>
+        <p>Built with ⚙ in Varanasi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/91XXXXXXXXXX" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    💬
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
