@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[CLINIC NAME] — Classical Homeopathy & Personalised Medicine</title>
+  
+  <!-- Typography: Playfair Display for Editorial Authority, Inter for Precision Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* DESIGN SYSTEM & CORE VARIABLES */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      /* Warm Editorial Healthcare Palette */
+      --color-bg-base: #FAF8F5;
+      --color-bg-elevated: #FFFFFF;
+      --color-bg-subtle: #F3EFEA;
+      --color-bg-dark: #121A17;
+      
+      --color-text-main: #141C18;
+      --color-text-muted: #56635D;
+      --color-text-light: #808D86;
+      
+      --color-accent: #233B31;
+      --color-accent-hover: #172821;
+      --color-gold: #B89260;
+      --color-gold-light: #EFE7DC;
+      --color-border: #E5DFC;
+      --color-border-subtle: #EBE5DD;
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      
+      --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: var(--color-bg-base);
+      color: var(--color-text-main);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      letter-spacing: -0.011em;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* TYPOGRAPHY SCALE */
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      line-height: 1.12;
+      color: var(--color-text-main);
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      color: var(--color-text-muted);
+      font-weight: 300;
+      font-size: 1.05rem;
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--color-gold);
+      margin-bottom: 1.25rem;
+      display: inline-block;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 2.5rem;
+    }
+
+    section {
+      padding: 9rem 0;
+      position: relative;
+    }
+
+    /* EDITORIAL BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      padding: 1.2rem 2.6rem;
+      font-family: var(--font-body);
+      font-size: 0.825rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.4s var(--ease-editorial);
+    }
+
+    .btn-primary {
+      background-color: var(--color-accent);
+      color: #FFFFFF;
+      border-color: var(--color-accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-accent-hover);
+      border-color: var(--color-accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(35, 59, 49, 0.15);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--color-text-main);
+      border-color: var(--color-border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+      background-color: var(--color-bg-elevated);
+    }
+
+    .btn svg {
+      transition: transform 0.3s var(--ease-editorial);
+      width: 16px;
+      height: 16px;
+    }
+
+    .btn:hover svg {
+      transform: translateX(4px);
+    }
+
+    /* NAVIGATION */
+    .nav-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: all 0.4s var(--ease-editorial);
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(229, 223, 212, 0.6);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 96px;
+      transition: height 0.4s ease;
+    }
+
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 500;
+      color: var(--color-accent);
+      letter-spacing: -0.01em;
+      line-height: 1;
+    }
+
+    .brand-subtitle {
+      font-family: var(--font-body);
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--color-gold);
+      margin-top: 0.3rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 3rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.85rem;
+      color: var(--color-text-main);
+      text-decoration: none;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      position: relative;
+      padding: 0.5rem 0;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0%;
+      height: 1.5px;
+      background-color: var(--color-gold);
+      transition: width 0.3s var(--ease-editorial);
+    }
+
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 100%;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-accent);
+      padding: 0.5rem;
+    }
+
+    /* PAGE VIEW CONTROLLER */
+    .page-view {
+      display: none;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .page-view.active {
+      display: block;
+      opacity: 1;
+    }
+
+    /* HERO SECTION */
+    .hero-split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 5rem;
+      align-items: center;
+      min-height: calc(100vh - 96px);
+      padding-top: 2rem;
+    }
+
+    .hero-title {
+      font-size: clamp(3.2rem, 5.2vw, 4.8rem);
+      line-height: 1.08;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--color-accent);
+      font-weight: 400;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      margin-bottom: 3rem;
+      max-width: 520px;
+      line-height: 1.7;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+    }
+
+    .hero-image-frame {
+      position: relative;
+      width: 100%;
+      height: 640px;
+      overflow: hidden;
+      background-color: var(--color-bg-subtle);
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 2rem;
+      left: -2rem;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 1.75rem 2rem;
+      border: 1px solid var(--color-border-subtle);
+      max-width: 280px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    }
+
+    .hero-badge p {
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--color-text-main);
+      font-weight: 400;
+    }
+
+    .hero-badge-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--color-accent);
+      margin-bottom: 0.3rem;
+      display: block;
+    }
+
+    /* TRUST SECTION - ASYMMETRICAL EDITORIAL LAYOUT */
+    .trust-section {
+      border-top: 1px solid var(--color-border-subtle);
+      border-bottom: 1px solid var(--color-border-subtle);
+      background-color: var(--color-bg-elevated);
+      padding: 6rem 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3rem;
+    }
+
+    .trust-item {
+      padding-right: 1.5rem;
+    }
+
+    .trust-item:not(:last-child) {
+      border-right: 1px solid var(--color-border-subtle);
+    }
+
+    .trust-item h4 {
+      font-size: 1.35rem;
+      margin-bottom: 0.75rem;
+      color: var(--color-accent);
+    }
+
+    .trust-item p {
+      font-size: 0.925rem;
+      line-height: 1.65;
+    }
+
+    /* DOCTOR EDITORIAL SECTION */
+    .doctor-editorial {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 6rem;
+      align-items: center;
+    }
+
+    .doctor-image-container {
+      position: relative;
+    }
+
+    .doctor-image-container img {
+      width: 100%;
+      height: 680px;
+      object-fit: cover;
+      object-position: center top;
+      background-color: var(--color-bg-subtle);
+    }
+
+    .doctor-bio h2 {
+      font-size: clamp(2.8rem, 4vw, 3.8rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .doctor-title {
+      font-size: 0.85rem;
+      color: var(--color-gold);
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      margin-bottom: 2rem;
+      display: block;
+      font-weight: 600;
+    }
+
+    .doctor-quote {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-style: italic;
+      color: var(--color-accent);
+      line-height: 1.35;
+      margin: 2.5rem 0;
+      padding-left: 2rem;
+      border-left: 2px solid var(--color-gold);
+    }
+
+    /* TREATMENTS LIST (MINIMALIST TABLE ACCORDION) */
+    .treatments-section {
+      background-color: var(--color-bg-subtle);
+    }
+
+    .treatments-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 4rem;
+    }
+
+    .treatment-list {
+      border-top: 1px solid var(--color-border);
+    }
+
+    .treatment-row {
+      border-bottom: 1px solid var(--color-border);
+      transition: background-color 0.3s ease;
+    }
+
+    .treatment-row:hover {
+      background-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .treatment-trigger {
+      width: 100%;
+      padding: 2.2rem 0;
+      background: none;
+      border: none;
+      text-align: left;
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: 80px 1.5fr 2fr 40px;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .treatment-num {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--color-gold);
+      letter-spacing: 0.1em;
+    }
+
+    .treatment-title {
+      font-size: 1.8rem;
+      color: var(--color-text-main);
+    }
+
+    .treatment-short {
+      color: var(--color-text-muted);
+      font-size: 1rem;
+    }
+
+    .treatment-icon {
+      justify-self: end;
+      color: var(--color-accent);
+      transition: transform 0.3s var(--ease-editorial);
+    }
+
+    .treatment-row.active .treatment-icon {
+      transform: rotate(45deg);
+    }
+
+    .treatment-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s var(--ease-editorial);
+    }
+
+    .treatment-body-inner {
+      padding: 0 0 2.5rem 80px;
+      max-width: 800px;
+    }
+
+    /* WHY CHOOSE US (EDITORIAL OFFSET) */
+    .why-us-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 6rem;
+    }
+
+    .why-us-left {
+      position: sticky;
+      top: 140px;
+      height: fit-content;
+    }
+
+    .why-card {
+      margin-bottom: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--color-border-subtle);
+    }
+
+    .why-card:last-child {
+      border-bottom: none;
+    }
+
+    .why-card h3 {
+      font-size: 1.85rem;
+      margin-bottom: 1rem;
+      color: var(--color-accent);
+    }
+
+    /* HOW IT WORKS (STAGGERED LIST) */
+    .how-it-works-section {
+      background-color: var(--color-bg-dark);
+      color: #FFFFFF;
+    }
+
+    .how-it-works-section h2 {
+      color: #FFFFFF;
+    }
+
+    .how-it-works-section .section-eyebrow {
+      color: var(--color-gold);
+    }
+
+    .timeline-list {
+      margin-top: 5rem;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3rem;
+    }
+
+    .timeline-item {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 2rem;
+    }
+
+    .step-num {
+      font-family: var(--font-display);
+      font-size: 3.5rem;
+      color: var(--color-gold);
+      line-height: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    .step-title {
+      font-size: 1.4rem;
+      color: #FFFFFF;
+      margin-bottom: 1rem;
+    }
+
+    .step-desc {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.95rem;
+      line-height: 1.65;
+    }
+
+    /* TESTIMONIALS (CLEAN EDITORIAL QUOTE) */
+    .testimonial-wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .testimonial-quote {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      line-height: 1.3;
+      color: var(--color-text-main);
+      margin-bottom: 3rem;
+      font-style: italic;
+    }
+
+    .testimonial-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .testimonial-author {
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+    }
+
+    .testimonial-sub {
+      font-size: 0.85rem;
+      color: var(--color-gold);
+    }
+
+    .slider-controls {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 3.5rem;
+    }
+
+    .slider-btn {
+      background: none;
+      border: 1px solid var(--color-border);
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-accent);
+      transition: all 0.3s ease;
+    }
+
+    .slider-btn:hover {
+      background: var(--color-accent);
+      color: #FFFFFF;
+      border-color: var(--color-accent);
+    }
+
+    /* FAQ ACCORDION */
+    .faq-wrapper {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--color-border-subtle);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 2rem 0;
+      background: none;
+      border: none;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      color: var(--color-text-main);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: color 0.3s ease;
+    }
+
+    .faq-question:hover {
+      color: var(--color-accent);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s var(--ease-editorial);
+    }
+
+    .faq-answer-inner {
+      padding-bottom: 2rem;
+      max-width: 720px;
+    }
+
+    /* CONTACT SECTION & MAP */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+    }
+
+    .contact-info-list {
+      margin-top: 3rem;
+      list-style: none;
+    }
+
+    .contact-info-item {
+      display: flex;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-info-item svg {
+      color: var(--color-gold);
+      margin-top: 0.2rem;
+      flex-shrink: 0;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 240px;
+      background-color: var(--color-bg-subtle);
+      margin-top: 2rem;
+      border: 1px solid var(--color-border-subtle);
+      overflow: hidden;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: grayscale(80%) contrast(90%);
+    }
+
+    .form-group {
+      margin-bottom: 1.75rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.6rem;
+      color: var(--color-text-main);
+      font-weight: 500;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 1.1rem 1.25rem;
+      background: var(--color-bg-elevated);
+      border: 1px solid var(--color-border);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--color-text-main);
+      transition: border-color 0.3s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--color-accent);
+    }
+
+    /* FOOTER */
+    .footer {
+      background-color: var(--color-bg-dark);
+      color: #FFFFFF;
+      padding: 6rem 0 3rem 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 5rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      color: #FFFFFF;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-links h5 {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--color-gold);
+      margin-bottom: 1.75rem;
+    }
+
+    .footer-links ul {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.85rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.45);
+    }
+
+    /* WHATSAPP FLOATING BUTTON */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 2.5rem;
+      right: 2.5rem;
+      background-color: #25D366;
+      color: #FFFFFF;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+      z-index: 990;
+      transition: transform 0.3s var(--ease-editorial);
+      text-decoration: none;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* APPOINTMENT MODAL */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(18, 26, 23, 0.75);
+      backdrop-filter: blur(10px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .modal-card {
+      background: var(--color-bg-base);
+      padding: 4rem;
+      max-width: 600px;
+      width: 90%;
+      position: relative;
+      border: 1px solid var(--color-border);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 2rem;
+      right: 2rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--color-text-main);
+    }
+
+    /* RESPONSIVE MEDIA QUERIES */
+    @media (max-width: 1024px) {
+      .hero-split, .doctor-editorial, .why-us-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+      }
+
+      .trust-grid, .timeline-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .trust-item {
+        padding-right: 0;
+        border-right: none !important;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .why-us-left {
+        position: static;
+      }
+
+      .treatment-trigger {
+        grid-template-columns: 50px 1fr 40px;
+      }
+
+      .treatment-short {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 5.5rem 0;
+      }
+
+      .container {
+        padding: 0 1.5rem;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 96px;
+        left: 0;
+        width: 100%;
+        background: var(--color-bg-base);
+        flex-direction: column;
+        padding: 3rem 2rem;
+        border-bottom: 1px solid var(--color-border);
+        transform: translateY(-150%);
+        transition: transform 0.4s var(--ease-editorial);
+        gap: 1.75rem;
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .hero-badge {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        max-width: 100%;
+        margin-top: 1rem;
+      }
+
+      .hero-image-frame {
+        height: 440px;
+      }
+
+      .trust-grid, .timeline-list {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY NAVBAR -->
+  <header class="nav-header">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo" onclick="switchPage('home')">
+        <span class="brand-title">[CLINIC NAME]</span>
+        <span class="brand-subtitle">Classical Homeopathy</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active" onclick="switchPage('home')">Home</a></li>
+          <li><a href="#about" class="nav-link" onclick="switchPage('about')">About Doctor</a></li>
+          <li><a href="#treatments" class="nav-link" onclick="switchPage('treatments')">Treatments</a></li>
+          <li><a href="#contact" class="nav-link" onclick="switchPage('contact')">Contact</a></li>
+        </ul>
+      </nav>
+      <div style="display: flex; gap: 1rem; align-items: center;">
+        <button class="btn btn-primary" onclick="openModal()" style="padding: 0.9rem 1.8rem;">
+          Book Appointment
+          <i data-lucide="arrow-right"></i>
+        </button>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HOME PAGE VIEW ==================== -->
+  <main id="page-home" class="page-view active">
+    
+    <!-- HERO SECTION -->
+    <section style="padding-top: 100px;">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-content">
+            <span class="section-eyebrow">Individualised Classical Medicine</span>
+            <h1 class="hero-title">Personalised Care. <em>Focused on You.</em></h1>
+            <p class="hero-subtitle">Restoring your body’s natural vitality through precise, non-invasive, and individualised homeopathic consultations tailored for lasting recovery.</p>
+            <div class="hero-cta-group">
+              <button class="btn btn-primary" onclick="openModal()">
+                Book Consultation
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <a href="#treatments" class="btn btn-outline" onclick="switchPage('treatments')">Explore Focus Areas</a>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <div class="hero-image-frame">
+              <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=85&w=1200" alt="[CLINIC NAME] Serene Consultation Space">
+            </div>
+            <div class="hero-badge">
+              <span class="hero-badge-title">Gentle & Root-Focused</span>
+              <p>Individualised remedy selection free from aggressive side effects or suppression.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <h4>In-Depth Evaluation</h4>
+            <p>Every case is assessed through a comprehensive review of individual physical and constitutional factors.</p>
+          </div>
+          <div class="trust-item">
+            <h4>Patient-Centred Focus</h4>
+            <p>We prioritize attentive listening, ensuring you are fully understood throughout your therapeutic path.</p>
+          </div>
+          <div class="trust-item">
+            <h4>Systemic Recovery</h4>
+            <p>Targeting the underlying functional imbalance rather than offering short-term symptom masking.</p>
+          </div>
+          <div class="trust-item">
+            <h4>Empathetic Guidance</h4>
+            <p>Dedicated ongoing support to help you achieve sustainable, long-term health and vitality.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTOR SECTION (EDITORIAL) -->
+    <section>
+      <div class="container">
+        <div class="doctor-editorial">
+          <div class="doctor-image-container">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=85&w=1000" alt="Dr. [DOCTOR NAME]">
+          </div>
+          <div class="doctor-bio">
+            <span class="section-eyebrow">Lead Practitioner</span>
+            <h2>Dr. [DOCTOR NAME]</h2>
+            <span class="doctor-title">[QUALIFICATIONS / DEGREE, e.g., BHMS, MD]</span>
+            <p>With extensive clinical experience in constitutional homeopathy, Dr. [DOCTOR NAME] integrates classical homeopathic precision with a thoughtful, modern understanding of patient care.</p>
+            <blockquote class="doctor-quote">
+              "True healing begins when we treat the unique individual rather than the diagnosis alone. Homeopathy respects the body's innate wisdom."
+            </blockquote>
+            <p>Specialising in chronic, recurring conditions and preventative wellness, our practice provides an unhurried, quiet space where every patient receives dedicated clinical attention.</p>
+            <div style="margin-top: 2.5rem;">
+              <button class="btn btn-outline" onclick="switchPage('about')">Read Full Profile</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TREATMENTS LIST SECTION (CLEAN ACCORDION LIST) -->
+    <section class="treatments-section">
+      <div class="container">
+        <div class="treatments-header">
+          <div>
+            <span class="section-eyebrow">Clinical Focus</span>
+            <h2>Specialised Care Areas</h2>
+          </div>
+          <button class="btn btn-outline" onclick="switchPage('treatments')">View All Specialties</button>
+        </div>
+        
+        <div class="treatment-list">
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">01</span>
+              <span class="treatment-title">Skin & Dermatological Care</span>
+              <span class="treatment-short">Targeted constitutional plans for eczema, psoriasis, and chronic dermatitis.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Chronic dermatological flare-ups often stem from internal immune and systemic imbalances. Our classical homeopathic approach aims to address these underlying triggers to encourage long-term skin recovery without relying on persistent topical steroid dependence.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">02</span>
+              <span class="treatment-title">Hair & Scalp Health</span>
+              <span class="treatment-short">Restoring vitality in cases of alopecia areata, thinning, and scalp conditions.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Scalp imbalances and sudden hair shedding are frequently connected to metabolic, hormonal, or stress factors. We provide individualised remedies formulated to nourish hair follicles naturally from within.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">03</span>
+              <span class="treatment-title">Digestive & Gut Health</span>
+              <span class="treatment-short">Gentle management for IBS, reflux, and chronic digestive sensitivity.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Gastrointestinal disorders require a subtle approach that restores gut motility and mucosal health without causing harsh disturbances. Homeopathy offers tailored solutions for long-term digestive comfort.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">04</span>
+              <span class="treatment-title">Respiratory & Allergy Care</span>
+              <span class="treatment-short">Long-term strategies for allergic rhinitis, asthma, and chronic sinus issues.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>By moderating hyper-reactive immune responses, our remedies assist in reducing the frequency and severity of allergic respiratory episodes and seasonal sensitivities.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section>
+      <div class="container">
+        <div class="why-us-grid">
+          <div class="why-us-left">
+            <span class="section-eyebrow">Our Philosophy</span>
+            <h2 style="font-size: clamp(2.5rem, 4vw, 3.6rem); margin-bottom: 1.75rem;">A Thoughtful Approach to Lasting Health</h2>
+            <p>We reject rigid, one-size-fits-all medical templates. Our practice operates on the core principle that true health requires a deep understanding of the patient's individual constitution.</p>
+          </div>
+          <div class="why-us-right">
+            <div class="why-card">
+              <h3>Root-Cause Analysis</h3>
+              <p>Rather than merely suppressing isolated external symptoms, we work to balance the deeper underlying factors causing recurring distress.</p>
+            </div>
+            <div class="why-card">
+              <h3>Safe & Micro-Dosed Remedies</h3>
+              <p>Our micro-dosed preparations are non-toxic, non-addictive, and safe for patients of all ages, including infants and elderly individuals.</p>
+            </div>
+            <div class="why-card">
+              <h3>Unhurried Clinical Time</h3>
+              <p>Initial consultations last up to 60 minutes, providing ample space to discuss your complete health history, lifestyle factors, and emotional well-being.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works-section">
+      <div class="container">
+        <span class="section-eyebrow">Your Therapeutic Journey</span>
+        <h2 style="font-size: clamp(2.2rem, 3.5vw, 3.2rem);">Four Steps to Restored Balance</h2>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="step-num">01</div>
+            <h3 class="step-title">In-Depth Consultation</h3>
+            <p class="step-desc">A detailed case evaluation exploring physical symptoms, medical history, stress factors, and personal disposition.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="step-num">02</div>
+            <h3 class="step-title">Case Synthesis</h3>
+            <p class="step-desc">Rigorous analysis to select the exact constitutional remedy that aligns with your complete health profile.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="step-num">03</div>
+            <h3 class="step-title">Personalised Plan</h3>
+            <p class="step-desc">Receiving your custom homeopathic remedies along with tailored lifestyle and nutritional recommendations.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="step-num">04</div>
+            <h3 class="step-title">Monitored Progress</h3>
+            <p class="step-desc">Regular follow-ups to evaluate improvements, refine dosage, and support sustained recovery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section>
+      <div class="container">
+        <div class="testimonial-wrapper">
+          <span class="section-eyebrow">Patient Experiences</span>
+          <div id="testimonial-slide">
+            <p class="testimonial-quote">"Dr. [DOCTOR NAME] took the time to understand my full history. Within months of starting treatment, my chronic skin flare-ups subsided significantly."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-author">[PATIENT INITIALS / NAME]</span>
+              <span class="testimonial-sub">Treated for Chronic Eczema</span>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-btn" onclick="prevTestimonial()" aria-label="Previous testimonial"><i data-lucide="arrow-left"></i></button>
+            <button class="slider-btn" onclick="nextTestimonial()" aria-label="Next testimonial"><i data-lucide="arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section style="background-color: var(--color-bg-subtle);">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 4rem;">
+          <span class="section-eyebrow">Frequently Asked Questions</span>
+          <h2 style="font-size: clamp(2.2rem, 3.5vw, 3rem);">Understanding Homeopathy</h2>
+        </div>
+        <div class="faq-wrapper">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              How does homeopathic care differ from conventional treatment?
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Homeopathy evaluates the individual as an integrated whole rather than treating isolated symptoms in isolation. Remedies are selected based on your unique physical and constitutional picture to stimulate self-healing.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              How quickly can I expect to notice improvements?
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Acute conditions can show positive changes within hours or days. Chronic ailments that have developed over years typically require a few months of steady treatment for progressive, lasting relief.</p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              Can homeopathic medicines be taken alongside current prescriptions?
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                <p>Yes. Homeopathic preparations are highly diluted and do not interfere with standard pharmaceutical medications. Always share your complete medical history during your initial consultation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section style="text-align: center; background: var(--color-bg-base);">
+      <div class="container">
+        <span class="section-eyebrow">Begin Your Healing Journey</span>
+        <h2 style="font-size: clamp(2.5rem, 4vw, 3.8rem); margin-bottom: 1.5rem;">Take the First Step Towards Personalised Health.</h2>
+        <p style="max-width: 600px; margin: 0 auto 3rem auto;">Book your initial consultation with Dr. [DOCTOR NAME] to discuss your path to long-term vitality.</p>
+        <button class="btn btn-primary" onclick="openModal()">
+          Book Consultation
+          <i data-lucide="arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== ABOUT DOCTOR PAGE ==================== -->
+  <main id="page-about" class="page-view">
+    <section style="padding-top: 140px;">
+      <div class="container">
+        <span class="section-eyebrow">Meet Your Practitioner</span>
+        <h1 style="font-size: clamp(3rem, 5vw, 4.5rem); margin-bottom: 2rem;">Dr. [DOCTOR NAME]</h1>
+        <div class="doctor-editorial">
+          <div class="doctor-image-container">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=85&w=1000" alt="Dr. [DOCTOR NAME]">
+          </div>
+          <div>
+            <p style="font-size: 1.25rem; color: var(--color-text-main); margin-bottom: 1.75rem; line-height: 1.6;">
+              Dr. [DOCTOR NAME] holds [DEGREE / QUALIFICATION, e.g., BHMS, MD in Homeopathy] with over [NUMBER] years of dedicated clinical experience in constitutional medicine.
+            </p>
+            <p style="margin-bottom: 1.5rem;">
+              Trained in classical homeopathic methodologies, the practice focuses on understanding the subtle connections between physical symptoms, lifestyle habits, and stress response.
+            </p>
+            <div style="border-top: 1px solid var(--color-border-subtle); padding-top: 2.5rem; margin-top: 2.5rem;">
+              <h4 style="margin-bottom: 1.5rem; font-size: 1.4rem;">Clinical Focus</h4>
+              <ul style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; font-size: 0.95rem;">
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--color-gold);"></i> Chronic Autoimmune Management</li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--color-gold);"></i> Pediatric & Child Healthcare</li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--color-gold);"></i> Dermatological Conditions</li>
+                <li style="display: flex; align-items: center; gap: 0.5rem;"><i data-lucide="check" style="width: 16px; color: var(--color-gold);"></i> Metabolic & Digestive Health</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== TREATMENTS PAGE ==================== -->
+  <main id="page-treatments" class="page-view">
+    <section style="padding-top: 140px;">
+      <div class="container">
+        <span class="section-eyebrow">Clinical Focus Areas</span>
+        <h1 style="font-size: clamp(3rem, 5vw, 4.5rem); margin-bottom: 1rem;">Specialised Homeopathic Care</h1>
+        <p style="max-width: 650px; margin-bottom: 5rem;">We offer individualised, evidence-guided homeopathic consultations for a wide spectrum of acute and chronic conditions.</p>
+        
+        <div class="treatment-list">
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">01</span>
+              <span class="treatment-title">Skin & Dermatological Care</span>
+              <span class="treatment-short">Targeted remedies for eczema, psoriasis, acne, and urticaria.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Addressing chronic skin conditions by rebalancing internal immune sensitivity rather than relying on persistent topical suppression.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">02</span>
+              <span class="treatment-title">Hair & Scalp Health</span>
+              <span class="treatment-short">Care for alopecia areata, sudden hair loss, and scalp disorders.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Nourishing hair roots naturally by addressing stress, metabolic shifts, and underlying nutritional absorption issues.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">03</span>
+              <span class="treatment-title">Digestive & Gut Health</span>
+              <span class="treatment-short">Relief for IBS, acid reflux, and chronic gastritis.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Gentle, non-irritating remedies formulated to soothe mucosal inflammation and optimize gastrointestinal motility.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">04</span>
+              <span class="treatment-title">Respiratory Conditions</span>
+              <span class="treatment-short">Care for allergic asthma, chronic sinusitis, and rhinitis.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Helping reduce sensitivity to environmental allergens and strengthening natural respiratory immunity.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">05</span>
+              <span class="treatment-title">Women's Health</span>
+              <span class="treatment-short">Support for PCOS, menstrual irregularities, and hormonal balance.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Restoring natural endocrine balance using micro-dosed constitutional remedies suited to individual cycles.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="treatment-row">
+            <button class="treatment-trigger" onclick="toggleTreatment(this)">
+              <span class="treatment-num">06</span>
+              <span class="treatment-title">Children's Health</span>
+              <span class="treatment-short">Gentle remedies for recurrent colds, allergies, and tonsillitis.</span>
+              <i data-lucide="plus" class="treatment-icon"></i>
+            </button>
+            <div class="treatment-body">
+              <div class="treatment-body-inner">
+                <p>Safe, non-toxic preparations designed specifically for sensitive young immune systems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CONTACT PAGE ==================== -->
+  <main id="page-contact" class="page-view">
+    <section style="padding-top: 140px;">
+      <div class="container">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h1 style="font-size: clamp(3rem, 5vw, 4.5rem); margin-bottom: 3.5rem;">Visit Our Practice</h1>
+        <div class="contact-grid">
+          <div>
+            <h3>Clinic Details</h3>
+            <p>Reach out to schedule your in-person or online consultation.</p>
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <strong>Address</strong><br>
+                  [CLINIC ADDRESS / BUILDING NAME]<br>
+                  [STREET NAME, CITY, POSTAL CODE]
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <i data-lucide="phone"></i>
+                <div>
+                  <strong>Phone & WhatsApp</strong><br>
+                  [PHONE NUMBER] / [WHATSAPP NUMBER]
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <i data-lucide="mail"></i>
+                <div>
+                  <strong>Email</strong><br>
+                  [CLINIC EMAIL ADDRESS]
+                </div>
+              </li>
+              <li class="contact-info-item">
+                <i data-lucide="clock"></i>
+                <div>
+                  <strong>Consultation Hours</strong><br>
+                  Monday – Saturday: [09:00 AM – 07:00 PM]<br>
+                  Sunday: [By Appointment Only]
+                </div>
+              </li>
+            </ul>
+
+            <!-- INTERACTIVE MAP PLACEHOLDER -->
+            <div class="map-frame">
+              <iframe src="https://maps.google.com/maps?q=Mumbai&t=&z=13&ie=UTF8&iwloc=&output=embed" title="Clinic Location Map"></iframe>
+            </div>
+          </div>
+
+          <div style="background: var(--color-bg-elevated); padding: 3.5rem; border: 1px solid var(--color-border-subtle);">
+            <h3 style="margin-bottom: 2rem; font-size: 2rem;">Send an Inquiry</h3>
+            <form onsubmit="handleFormSubmit(event)">
+              <div class="form-group">
+                <label>Your Full Name</label>
+                <input type="text" class="form-control" required placeholder="Full Name">
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" class="form-control" required placeholder="+91 00000 00000">
+              </div>
+              <div class="form-group">
+                <label>Primary Health Concern</label>
+                <input type="text" class="form-control" placeholder="e.g. Eczema, IBS, Sinusitis">
+              </div>
+              <div class="form-group">
+                <label>Message</label>
+                <textarea class="form-control" rows="4" placeholder="How can we assist you?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/[WHATSAPP_NUMBER]" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i data-lucide="message-circle" style="width: 28px; height: 28px;"></i>
+  </a>
+
+  <!-- APPOINTMENT MODAL -->
+  <div class="modal-overlay" id="appointmentModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()"><i data-lucide="x"></i></button>
+      <span class="section-eyebrow">Schedule Consultation</span>
+      <h3 style="font-size: 2.2rem; margin-bottom: 2rem;">Book Your Appointment</h3>
+      <form onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" class="form-control" required placeholder="Full Name">
+        </div>
+        <div class="form-group">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" class="form-control" required placeholder="Phone Number">
+        </div>
+        <div class="form-group">
+          <label>Consultation Mode</label>
+          <select class="form-control">
+            <option>In-Clinic Consultation</option>
+            <option>Online Video Consultation</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Confirm Booking Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">[CLINIC NAME]</div>
+          <p style="color: rgba(255,255,255,0.6); max-width: 320px; font-size: 0.9rem; line-height: 1.7;">
+            Individualised, classical homeopathic care focused on root-cause restoration and patient well-being.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="#home" onclick="switchPage('home')">Home</a></li>
+            <li><a href="#about" onclick="switchPage('about')">About Practitioner</a></li>
+            <li><a href="#treatments" onclick="switchPage('treatments')">Specialties</a></li>
+            <li><a href="#contact" onclick="switchPage('contact')">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Specialties</h5>
+          <ul>
+            <li><a href="#treatments" onclick="switchPage('treatments')">Dermatology</a></li>
+            <li><a href="#treatments" onclick="switchPage('treatments')">Gastrointestinal</a></li>
+            <li><a href="#treatments" onclick="switchPage('treatments')">Respiratory Care</a></li>
+            <li><a href="#treatments" onclick="switchPage('treatments')">Pediatrics</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Practice</h5>
+          <ul>
+            <li style="color: rgba(255,255,255,0.65); font-size: 0.9rem;">[CLINIC ADDRESS]</li>
+            <li style="color: rgba(255,255,255,0.65); font-size: 0.9rem;">[PHONE NUMBER]</li>
+            <li style="color: rgba(255,255,255,0.65); font-size: 0.9rem;">[CLINIC EMAIL]</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span id="year"></span> [CLINIC NAME]. All rights reserved.</div>
+        <div>Classical Homeopathic Care.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function switchPage(pageId) {
+      const pages = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      pages.forEach(page => page.classList.remove('active'));
+      navLinks.forEach(link => link.classList.remove('active'));
+
+      const selectedPage = document.getElementById(`page-${pageId}`);
+      if (selectedPage) {
+        selectedPage.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach(link => {
+        if (link.getAttribute('href') === `#${pageId}`) {
+          link.classList.add('active');
+        }
+      });
+
+      document.getElementById('navLinks').classList.remove('active');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+
+    function toggleTreatment(buttonElement) {
+      const row = buttonElement.parentElement;
+      const body = buttonElement.nextElementSibling;
+      const isOpen = row.classList.contains('active');
+
+      document.querySelectorAll('.treatment-row').forEach(item => {
+        item.classList.remove('active');
+        item.querySelector('.treatment-body').style.maxHeight = null;
+      });
+
+      if (!isOpen) {
+        row.classList.add('active');
+        body.style.maxHeight = body.scrollHeight + "px";
+      }
+    }
+
+    function toggleFaq(buttonElement) {
+      const answerElement = buttonElement.nextElementSibling;
+      const isOpen = answerElement.style.maxHeight;
+
+      document.querySelectorAll('.faq-answer').forEach(item => {
+        item.style.maxHeight = null;
+      });
+
+      if (!isOpen) {
+        answerElement.style.maxHeight = answerElement.scrollHeight + "px";
+      }
+    }
+
+    const testimonials = [
+      {
+        quote: '"Dr. [DOCTOR NAME] took the time to understand my full history. Within months of starting treatment, my chronic skin flare-ups subsided significantly."',
+        author: '[PATIENT INITIALS / NAME]',
+        condition: 'Treated for Chronic Eczema'
+      },
+      {
+        quote: '"After years of struggling with digestive discomfort, homeopathy provided long-overdue relief without harsh medication side effects."',
+        author: '[PATIENT INITIALS / NAME]',
+        condition: 'Treated for IBS & Acid Reflux'
+      },
+      {
+        quote: '"Attentive, empathetic, and genuinely individualised care. My son’s allergic respiratory flare-ups have improved remarkably."',
+        author: '[PATIENT INITIALS / NAME]',
+        condition: 'Treated for Pediatric Respiratory Allergy'
+      }
+    ];
+
+    let currentTestimonialIndex = 0;
+
+    function renderTestimonial(index) {
+      const container = document.getElementById('testimonial-slide');
+      const data = testimonials[index];
+      container.style.opacity = 0;
+      setTimeout(() => {
+        container.innerHTML = `
+          <p class="testimonial-quote">${data.quote}</p>
+          <div class="testimonial-meta">
+            <span class="testimonial-author">${data.author}</span>
+            <span class="testimonial-sub">${data.condition}</span>
+          </div>
+        `;
+        container.style.opacity = 1;
+      }, 200);
+    }
+
+    function nextTestimonial() {
+      currentTestimonialIndex = (currentTestimonialIndex + 1) % testimonials.length;
+      renderTestimonial(currentTestimonialIndex);
+    }
+
+    function prevTestimonial() {
+      currentTestimonialIndex = (currentTestimonialIndex - 1 + testimonials.length) % testimonials.length;
+      renderTestimonial(currentTestimonialIndex);
+    }
+
+    function openModal() {
+      document.getElementById('appointmentModal').classList.add('active');
+    }
+
+    function closeModal() {
+      document.getElementById('appointmentModal').classList.remove('active');
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      alert('Thank you! Your inquiry has been submitted. The clinic team will contact you shortly.');
+      closeModal();
+    }
+  </script>
+</body>
+</html>
